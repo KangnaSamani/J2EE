@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <!-- Hello Servlet -->
+    <servlet>
+        <servlet-name>HelloServlet</servlet-name>
+        <servlet-class>HelloServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>HelloServlet</servlet-name>
+        <url-pattern>/hello</url-pattern>
+    </servlet-mapping>
+
+    <!-- DateTime Servlet -->
+    <servlet>
+        <servlet-name>DateTimeServlet</servlet-name>
+        <servlet-class>DateTimeServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>DateTimeServlet</servlet-name>
+        <url-pattern>/datetime</url-pattern>
+    </servlet-mapping>
+
+    <!-- Welcomee Servlet -->
+    <servlet>
+        <servlet-name>WelcomeServlet</servlet-name>
+        <servlet-class>WelcomeServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>WelcomeServlet</servlet-name>
+        <url-pattern>/welcome</url-pattern>
+    </servlet-mapping>
+
+    <!-- Employee Servlet -->
+    <servlet>
+        <servlet-name>EmployeeServlet</servlet-name>
+        <servlet-class>EmployeeServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>EmployeeServlet</servlet-name>
+        <url-pattern>/employee</url-pattern>
+    </servlet-mapping>
+
+    <!-- Student Servlet -->
+    <servlet>
+        <servlet-name>StudentServlet</servlet-name>
+        <servlet-class>StudentServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>StudentServlet</servlet-name>
+        <url-pattern>/student</url-pattern>
+    </servlet-mapping>
+
+    <!-- LifeCycle Servlet -->
+    <servlet>
+        <servlet-name>LifeCycleServlet</servlet-name>
+        <servlet-class>LifeCycleServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LifeCycleServlet</servlet-name>
+        <url-pattern>/lifecycle</url-pattern>
+    </servlet-mapping>
+
+    <!-- Header Servlet -->
+    <servlet>
+        <servlet-name>HeaderServlet</servlet-name>
+        <servlet-class>HeaderServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>HeaderServlet</servlet-name>
+        <url-pattern>/header</url-pattern>
+    </servlet-mapping>
+
+    <!-- Login Servlet -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>LoginServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <!-- Calculator Servlet -->
+    <servlet>
+        <servlet-name>CalculatorServlet</servlet-name>
+        <servlet-class>CalculatorServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CalculatorServlet</servlet-name>
+        <url-pattern>/calculator</url-pattern>
+    </servlet-mapping>
+
+    <!-- Redirect Servlet -->
+    <servlet>
+        <servlet-name>RedirectServlet</servlet-name>
+        <servlet-class>RedirectServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>RedirectServlet</servlet-name>
+        <url-pattern>/redirect</url-pattern>
+    </servlet-mapping>
+
+    <!-- Custom 404 Error Page -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/error404.html</location>
+    </error-page>
+
+    <!-- Error Servlet -->
+    <servlet>
+        <servlet-name>ErrorServlet</servlet-name>
+        <servlet-class>ErrorServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ErrorServlet</servlet-name>
+        <url-pattern>/error</url-pattern>
+    </servlet-mapping>
+
+    <!-- URL Servlet -->
+    <servlet>
+        <servlet-name>URLServlet</servlet-name>
+        <servlet-class>URLServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>URLServlet</servlet-name>
+        <url-pattern>/url</url-pattern>
+    </servlet-mapping>
+
+    <!-- URLRewrite Servlet -->
+    <servlet>
+        <servlet-name>URLRewriteServlet</servlet-name>
+        <servlet-class>URLRewriteServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>URLRewriteServlet</servlet-name>
+        <url-pattern>/urlrewrite</url-pattern>
+    </servlet-mapping>
+
+    <!-- HiddenField Servlet -->
+    <servlet>
+        <servlet-name>HiddenFieldServlet</servlet-name>
+        <servlet-class>HiddenFieldServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>HiddenFieldServlet</servlet-name>
+        <url-pattern>/hidden</url-pattern>
+    </servlet-mapping>
+
+    <!-- Cookie Servlet -->
+    <servlet>
+        <servlet-name>CookieServlet</servlet-name>
+        <servlet-class>CookieServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CookieServlet</servlet-name>
+        <url-pattern>/cookie</url-pattern>
+    </servlet-mapping>
+
+    <!-- Cookie2 Servlet -->
+    <servlet>
+        <servlet-name>CookieServlet2</servlet-name>
+        <servlet-class>CookieServlet2</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CookieServlet2</servlet-name>
+        <url-pattern>/cookie2</url-pattern>
+    </servlet-mapping>
+
+    <!-- Visit Servlet -->
+    <servlet>
+        <servlet-name>VisitServlet</servlet-name>
+        <servlet-class>VisitServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>VisitServlet</servlet-name>
+        <url-pattern>/visit</url-pattern>
+    </servlet-mapping>
+
+    <!-- Color Servlet -->
+    <servlet>
+        <servlet-name>ColorServlet</servlet-name>
+        <servlet-class>ColorServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ColorServlet</servlet-name>
+        <url-pattern>/color</url-pattern>
+    </servlet-mapping>
+
+    <!-- Color Servlet -->
+    <servlet>
+        <servlet-name>SessionServlet</servlet-name>
+        <servlet-class>SessionServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>SessionServlet</servlet-name>
+        <url-pattern>/session</url-pattern>
+    </servlet-mapping>
+
+    <!-- NameSession Servlet -->
+    <servlet>
+        <servlet-name>NameSessionServlet</servlet-name>
+        <servlet-class>NameSessionServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>NameSessionServlet</servlet-name>
+        <url-pattern>/name</url-pattern>
+    </servlet-mapping>
+
+    <!-- LoginSession Servlet -->
+    <servlet>
+        <servlet-name>LoginSessionServlet</servlet-name>
+        <servlet-class>LoginSessionServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginSessionServlet</servlet-name>
+        <url-pattern>/sessionlogin</url-pattern>
+    </servlet-mapping>
+
+    <!-- VisitCount Servlet -->
+    <servlet>
+        <servlet-name>VisitCountServlet</servlet-name>
+        <servlet-class>VisitCountServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>VisitCountServlet</servlet-name>
+        <url-pattern>/visitcount</url-pattern>
+    </servlet-mapping>
+
+    <!-- SessionColor Servlet -->
+    <servlet>
+        <servlet-name>SessionColorServlet</servlet-name>
+        <servlet-class>SessionColorServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>SessionColorServlet</servlet-name>
+        <url-pattern>/sessioncolor</url-pattern>
+    </servlet-mapping>
+
+    <!-- Auth Servlet -->
+    <servlet>
+        <servlet-name>AuthServlet</servlet-name>
+        <servlet-class>AuthServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AuthServlet</servlet-name>
+        <url-pattern>/auth</url-pattern>
+    </servlet-mapping>
+</web-app>
